@@ -1,4 +1,4 @@
-# Steel Industry Energy Consumption Analysis
+# Анализ энергопотребления сталелитейной промышленности
 
 ## Описание проекта
 
